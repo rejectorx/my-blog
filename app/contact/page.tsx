@@ -20,8 +20,8 @@ export default function ContactPage() {
           },
           {
             label: "X / Twitter",
-            value: "@kbksi_",
-            href: "https://x.com/kbksi_",
+            value: "@rejectorx",
+            href: "https://x.com/rejectorx",
           },
           {
             label: "LinkedIn",
