@@ -55,7 +55,7 @@ export default function Navbar() {
           href="/"
           className="font-display text-xl font-semibold tracking-tight text-ink"
         >
-          Kymu<span className="text-accent">.</span>
+          rejector<span className="text-accent">.</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-8 font-mono text-sm">
