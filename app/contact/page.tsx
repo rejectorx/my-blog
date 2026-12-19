@@ -15,8 +15,8 @@ export default function ContactPage() {
         {[
           {
             label: "Email",
-            value: "kimuxsxs@gmail.com",
-            href: "mailto:kimuxsxs@gmail.com",
+            value: "rejectorxs@gmail.com",
+            href: "mailto:rejectorxs@gmail.com",
           },
           {
             label: "X / Twitter",
